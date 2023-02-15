@@ -19,6 +19,7 @@ Contributors, please look for a project that interests you in the table below. B
 [Move R interface of volesti to a new repository](https://github.com/GeomScale/gsoc23/wiki/Move-R-interface) | C Bachelard, A Chalkis, V Fisikopoulos, E Tsigaridas | R | 175 |  
 [Memory allocation in facet redundancy removal in dingo](https://github.com/GeomScale/gsoc23/wiki/Memory-allocation-in-facet-redundancy-removal-in-dingo) | A Chalkis, V Fisikopoulos, E Tsigaridas | Python | 175 |  
 [Simulated Annealing for high dimensional log-concave sampling](https://github.com/GeomScale/gsoc23/wiki/Simulated-Annealing-for-high-dimensional-log-concave-sampling) | V Fisikopoulos, C Konaxis, E Tsigaridas | C++ | 350 |  
+[A comparative study of uniform high-dimensional samplers](https://github.com/GeomScale/gsoc23/wiki/A-comparative-study-of-uniform-high-dimensional-samplers) |  A Chalkis, M Papachristou, E Tsigaridas | C++/R | 175 |  
 
 All contributor applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, contributor's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, thus, only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good contributor application. 
 
