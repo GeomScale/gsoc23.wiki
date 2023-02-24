@@ -3,7 +3,7 @@ Welcome to the **GeomScale** Google Summer of Code 2023 wiki!
 This wiki will be the central hub of information regarding the **GeomScale** participation in the Google Summer of Code (GSoC) 2023. Administrators are Vissarion Fisikopoulos (<vissarion.fisikopoulos@gmail.com>), Apostolos Chalkis (<tolis.chal@gmail.com>) and Elias Tsigaridas (<elias.tsigaridas@gmail.com>). 
 
 Everyone who wants to participate in Google Summer of Code with **GeomScale** should:
-- read [what GSoC is about](https://summerofcode.withgoogle.com/about) and have a look at [past GSoC programs](https://summerofcode.withgoogle.com/archive); *note* that [the program maintain the big changes of the last year] (https://opensource.googleblog.com/2022/11/get-ready-for-google-summer-of-code-2023.html),
+- read [what GSoC is about](https://summerofcode.withgoogle.com/about) and have a look at [past GSoC programs](https://summerofcode.withgoogle.com/archive); *note* that [the program maintain the big changes of the last year](https://opensource.googleblog.com/2022/11/get-ready-for-google-summer-of-code-2023.html),
 - join our [mailing list](https://groups.google.com/g/geomscale-gsoc) where discussions and announcements about projects will take place, 
 - join **GeomScale** community channel on [gitter](https://gitter.im/GeomScale/community?utm_source=share-link&utm_medium=link&utm_campaign=share-link), which is mostly for real time communication.
 
