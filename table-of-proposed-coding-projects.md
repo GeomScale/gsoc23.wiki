@@ -12,7 +12,6 @@ Contributors, please look for a project that interests you in the table below. B
 
  Proposal                        | Mentors                  | Languages | Hours |
 ---------------------------------|--------------------------|-----------|------|
- [[MENTORS-COPY-THIS-TEMPLATE]]  |                          |           |      |
 [Randomized SDP solver](https://github.com/GeomScale/gsoc23/wiki/Randomized-solver-for-Semidefinite-Programs) | E Tsigaridas, V Fisikopoulos, A Chalkis  | C++/R | 350 |  
 [Exclude Lpsolve from R and C++ interfaces of volesti](https://github.com/GeomScale/gsoc23/wiki/Exclude-Lpsolve) | Z Zafeirakopoulos, V Fisikopoulos, A Chalkis |  C++/R | 350 |  
 [More efficient volume computation](https://github.com/GeomScale/gsoc23/wiki/Volume-computation) | V Fisikopoulos, E Tsigaridas, M Bender | C++ | 350 |    
