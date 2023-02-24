@@ -6,9 +6,9 @@ In this project the student has to exploit new non_uniform sampling algorithms t
 
 ## References  
 
-[1] Chalkis, Emiris, Fisikopoulos - [A practical algorithm for volume estimation based on billiard trajectories and simulated annealing](https://arxiv.org/pdf/1905.05494) 2023
+[1] Chalkis, Emiris, Fisikopoulos - [A practical algorithm for volume estimation based on billiard trajectories and simulated annealing](https://arxiv.org/pdf/1905.05494)
 
-[2] Cousins,  Vempala - [A practical volume algorithm](https://mpc.zib.de/archive/2016/2/Cousins-Vempala2016_Article_APracticalVolumeAlgorithm.pdf) 2016
+[2] Cousins,  Vempala - [A practical volume algorithm](https://mpc.zib.de/archive/2016/2/Cousins-Vempala2016_Article_APracticalVolumeAlgorithm.pdf)
 
 [3] Ari Pakman, Liam Paninski, [Exact Hamiltonian Monte Carlo for Truncated Multivariate Gaussians](https://arxiv.org/abs/1208.4118).
 
