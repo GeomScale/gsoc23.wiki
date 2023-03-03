@@ -6,6 +6,13 @@ with (i) No-U-Turn Hamiltonian Monte Carlo (HMC) and (ii) Constrained Riemannian
 The contributor will have to tune and perform benchmarks for those two methods in various
 metabolic networks. Python interfaces should be implemented wherever needed.  
 
+## Useful links 
+
+https://github.com/GeomScale/volesti/pulls?q=is%3Apr+author%3Aiakoviid+is%3Aclosed
+
+https://github.com/GeomScale/volesti/pull/216
+
+
 ## Mentors
 Contributors, please contact both mentors below after completing at least one of the tests below.
 
