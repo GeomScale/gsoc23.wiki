@@ -15,7 +15,7 @@ Contributors, please look for a project that interests you in the table below. B
 [Randomized SDP solver](https://github.com/GeomScale/gsoc23/wiki/Randomized-solver-for-Semidefinite-Programs) | E Tsigaridas, V Fisikopoulos, A Chalkis  | C++/R | 350 |  
 [Exclude Lpsolve from R and C++ interfaces of volesti](https://github.com/GeomScale/gsoc23/wiki/Exclude-Lpsolve) | Z Zafeirakopoulos, V Fisikopoulos, A Chalkis |  C++/R | 350 |  
 [More efficient volume computation](https://github.com/GeomScale/gsoc23/wiki/Volume-computation) | V Fisikopoulos, E Tsigaridas, M Bender | C++ | 350 |    
-[Move R interface of volesti to a new repository](https://github.com/GeomScale/gsoc23/wiki/Move-R-interface) | C Bachelard, A Chalkis, V Fisikopoulos, E Tsigaridas | R | 175 |  
+[Move R interface of volesti to a new repository](https://github.com/GeomScale/gsoc23/wiki/Move-R-interface-of-volesti-to-a-new-repository) | C Bachelard, A Chalkis, V Fisikopoulos, E Tsigaridas | R | 175 |  
 [Memory allocation in facet redundancy removal in dingo](https://github.com/GeomScale/gsoc23/wiki/Memory-allocation-in-facet-redundancy-removal-in-dingo) | A Chalkis, V Fisikopoulos, E Tsigaridas | Python | 175 |  
 [Simulated Annealing for high dimensional log-concave sampling](https://github.com/GeomScale/gsoc23/wiki/Simulated-Annealing-for-high-dimensional-log-concave-sampling) | V Fisikopoulos, C Konaxis, E Tsigaridas | C++ | 350 |  
 [A comparative study of uniform high-dimensional samplers](https://github.com/GeomScale/gsoc23/wiki/A-comparative-study-of-uniform-high-dimensional-samplers) |  A Chalkis, M Papachristou, E Tsigaridas | C++/R | 175 |  
