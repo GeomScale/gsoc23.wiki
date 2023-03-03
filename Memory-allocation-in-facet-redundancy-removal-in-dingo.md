@@ -14,7 +14,7 @@ represents a metabolic network with a convex polytope. Typically, there are a fe
 
 The student will have to improve the memory allocation in the existing Python implementation of dingo which removes the redundant facets of a polytope. She/he will have to provide experimental evidence that the new implementation is more efficient.
 
-**Difficulty**: Easy  
+An additional task of this project is to implement parallelization in dingo.   
 
 
 ## Skills 
