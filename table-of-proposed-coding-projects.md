@@ -12,13 +12,13 @@ Contributors, please look for a project that interests you in the table below. B
 
  Proposal                        | Mentors                  | Languages | Hours |
 ---------------------------------|--------------------------|-----------|------|
-[Randomized SDP solver](https://github.com/GeomScale/gsoc23/wiki/Randomized-solver-for-Semidefinite-Programs) | E Tsigaridas, V Fisikopoulos, A Chalkis  | C++/R | 350 |  
-[Exclude Lpsolve from R and C++ interfaces of volesti](https://github.com/GeomScale/gsoc23/wiki/Exclude-Lpsolve) | Z Zafeirakopoulos, V Fisikopoulos, A Chalkis |  C++/R | 350 |  
-[More efficient volume computation](https://github.com/GeomScale/gsoc23/wiki/Volume-computation) | V Fisikopoulos, E Tsigaridas, M Bender | C++ | 350 |    
-[Move R interface of volesti to a new repository](https://github.com/GeomScale/gsoc23/wiki/Move-R-interface-of-volesti-to-a-new-repository) | C Bachelard, A Chalkis, V Fisikopoulos, E Tsigaridas | R | 175 |  
-[Memory allocation in facet redundancy removal and parallelism in dingo](https://github.com/GeomScale/gsoc23/wiki/Memory-allocation-in-facet-redundancy-removal-in-dingo) | A Chalkis, V Fisikopoulos, E Tsigaridas | Python | 175 |  
-[A comparative study of NUTS-HMC vs CRHMC](https://github.com/GeomScale/gsoc23/wiki/Compare-NUTS-HMC-vs-CRHMC) | V Fisikopoulos, C Konaxis, E Tsigaridas | C++ | 350 |  
-[Randomized geometric tools for anomaly detection in stock markets](https://github.com/GeomScale/gsoc23/wiki/Randomized-geometric-tools-for-anomaly-detection-in-stock-markets) |  A Chalkis, M Papachristou, E Tsigaridas | C++/R | 175 |  
+[Randomized SDP solver](https://github.com/GeomScale/gsoc23/wiki/Randomized-solver-for-Semidefinite-Programs) | R&D  | C++/R | 350 |  
+[More efficient volume computation](https://github.com/GeomScale/gsoc23/wiki/Volume-computation) | R&D | C++ | 350 |    
+[A comparative study of NUTS-HMC vs CRHMC](https://github.com/GeomScale/gsoc23/wiki/Compare-NUTS-HMC-vs-CRHMC) | R&D | C++/Python | 350 |  
+[Randomized geometric tools for anomaly detection in stock markets](https://github.com/GeomScale/gsoc23/wiki/Randomized-geometric-tools-for-anomaly-detection-in-stock-markets) | Dev | C++/R | 175 |  
+[Exclude Lpsolve from R and C++ interfaces of volesti](https://github.com/GeomScale/gsoc23/wiki/Exclude-Lpsolve) | Dev |  C++/R | 175 |  
+[Move R interface of volesti to a new repository](https://github.com/GeomScale/gsoc23/wiki/Move-R-interface-of-volesti-to-a-new-repository) | Dev | R | 175 |  
+[Memory allocation in facet redundancy removal and parallelism in dingo](https://github.com/GeomScale/gsoc23/wiki/Memory-allocation-in-facet-redundancy-removal-in-dingo) | Dev | Python | 175 |  
 
 
 All contributor applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, contributor's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, thus, only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good contributor application. 
