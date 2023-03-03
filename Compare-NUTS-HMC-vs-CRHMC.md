@@ -1,7 +1,7 @@
 ## Background  
 
 This project is about sampling from high dimensional log-concave distributions
-with No-U-Turn Hamiltonian Monte Carlo (HMC) and Riemmanian HMC Sampler. 
+with (i) No-U-Turn Hamiltonian Monte Carlo (HMC) and (ii) Constrained Riemannian Hamiltonian Monte Carlo  Samplers. 
 
 The contributor will have to tune and perform benchmarks for those two methods in various
 metabolic networks. Python interfaces should be implemented wherever needed.  
