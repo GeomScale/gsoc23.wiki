@@ -6,11 +6,15 @@ For all the changes that GSoC 2023 brings refer to the [official website](https:
 
 ---
 
+The two main repositories of GeomScale is [volesti](https://github.com/GeomScale/volesti) (*C++ implementation and R interface*) and [dingo](https://github.com/GeomScale/dingo) (*Python package that uses C++ functions via Cython*). Proposed projects are related to those repositories. There are **two** types of coding projects: research and development (marked as *R&D* in the table below) and pure development (marked as *Dev* in the table below). *R&D* projects needs a deep understanding of the mathematical background in addition to the implementation details that are needed by the *Dev* projects. Typically the former is more demanding than the later but this also depends on the background of the contributor.   
+
+---
+
 Mentors, please edit this wiki page, and add your ideas to the table below.
 
 Contributors, please look for a project that interests you in the table below. Before emailing project mentors, please do at least one project **test** and post a link to your solution on the proposal's wiki page.
 
- Proposal                        | Mentors                  | Languages | Hours |
+ Proposal                        | Type                  | Languages | Hours |
 ---------------------------------|--------------------------|-----------|------|
 [Randomized SDP solver](https://github.com/GeomScale/gsoc23/wiki/Randomized-solver-for-Semidefinite-Programs) | R&D  | C++/R | 350 |  
 [More efficient volume computation](https://github.com/GeomScale/gsoc23/wiki/Volume-computation) | R&D | C++ | 350 |    
