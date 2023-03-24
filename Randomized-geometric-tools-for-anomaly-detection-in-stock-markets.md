@@ -1,7 +1,7 @@
 ## Overview
 
 Integrate the code from https://zenodo.org/record/7198256 into volesti repository.  
-The code implements the methods in [this paper](https://arxiv.org/abs/2205.03852).  
+The code implements the methods in [this paper](https://arxiv.org/abs/2205.03852) [AISTATS 2023].  
 
 For more details contact the mentors.  
 
