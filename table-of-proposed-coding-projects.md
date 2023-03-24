@@ -23,7 +23,11 @@ Contributors, please look for a project that interests you in the table below. B
 [Exclude Lpsolve from R and C++ interfaces of volesti](https://github.com/GeomScale/gsoc23/wiki/Exclude-Lpsolve) | Dev |  C++/R | 175 |  
 [Move R interface of volesti to a new repository](https://github.com/GeomScale/gsoc23/wiki/Move-R-interface-of-volesti-to-a-new-repository) | Dev | R | 175 |  
 [Memory allocation in facet redundancy removal and parallelism in dingo](https://github.com/GeomScale/gsoc23/wiki/Memory-allocation-in-facet-redundancy-removal-in-dingo) | Dev | Python | 175 |  
+[Support exponential sampling from the space of steady states of a metabolic network](https://github.com/GeomScale/gsoc23/wiki/Exponential-sampling-in-dingo) | A Chalkis, H Zafeiropoulos | Dev | C++/Python | 175
 
+
+
+[Support exponential sampling from the space of steady states of a metabolic network](https://github.com/GeomScale/gsoc23/wiki/Support-exponential-sampling-from-the-space-of-steady-states-of-a-metabolic-network) 	A Chalkis, H Zafeiropoulos 	C++/Python 	175
 
 All contributor applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, contributor's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, thus, only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good contributor application. 
 
